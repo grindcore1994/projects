@@ -1,0 +1,32 @@
+[agent]
+primary = "codex"
+fallback = "claude"
+timeout_seconds = 180
+
+[comfy]
+url = "http://127.0.0.1:8188"
+job_timeout_seconds = 1800
+
+[generation]
+max_retries = 3
+
+[export]
+width = 1280
+height = 720
+fps = 24
+
+[vast]
+preferred = ["RTX_5090", "RTX_4090", "RTX_6000_Ada"]
+max_usd_per_hour = 0.65
+min_reliability = 0.99
+disk_gb = 200
+lease_minutes = 30
+startup_minutes = 15
+idle_minutes = 5
+transfer_reserve_usd = 0.50
+remote_port = 8188
+image = ""
+
+[budget]
+project_usd = 12
+daily_usd = 20

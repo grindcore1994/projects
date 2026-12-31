@@ -1,0 +1,18 @@
+{
+  "name": "dedulina-seredina",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "build": "sh build.sh"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@fontsource/rubik": "^6.0.0",
+    "@fontsource/rubik-bubbles": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  },
+  "private": true
+}

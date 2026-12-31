@@ -1,0 +1,16 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: Богатей
+## Notes: Где фармить с твоими навыками. /bog
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+## Version: 1.1.0
+## SavedVariables: BogateyDB
+## OptionalDeps: Auctionator
+
+Farm.lua
+Market.lua
+Economy.lua
+Session.lua
+Views.lua
+ClassicUI.lua
+Window.lua

@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Forever Vendor Sniper
+## Notes: Finds auctions below vendor value. Experimental Forever 1.60.1 build.
+## IconTexture: Interface\Icons\INV_Misc_Spyglass_02
+## Author: grindcore1994
+## Version: 0.2.20
+## OptionalDeps: Auctionator, CheapUpgrades
+## SavedVariables: FVS_DB
+## SavedVariablesPerCharacter: FVS_Profit
+ClassicUI.lua
+ForeverVendorSniper.lua

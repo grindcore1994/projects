@@ -1,0 +1,10 @@
+Places.lua is a derived data file. Its facts were extracted from two addons
+published under the GNU General Public License, version 3:
+
+  QuestieDB               quest finishers, coordinates, Russian names
+                          https://github.com/Questie
+  Shortest Path Forever   zone bounds and flight points in world yards
+                          https://github.com/cjber/shortest-path-forever
+
+If you distribute Snabzhenie, keep this notice and follow the terms of the GPL-3.0
+for this file: https://www.gnu.org/licenses/gpl-3.0.html

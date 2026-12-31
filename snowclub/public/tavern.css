@@ -1,0 +1,526 @@
+@font-face {
+  font-family: Hall;
+  src: url(vollkorn-cyrillic-700-normal.woff2);
+  font-weight: 700;
+  unicode-range: U+0400-045F;
+}
+@font-face {
+  font-family: Hall;
+  src: url(vollkorn-latin-700-normal.woff2);
+  font-weight: 700;
+}
+:root {
+  color-scheme: dark;
+  --gold: #ffda87;
+  --paper: #f6e4bd;
+  --dim: #c4a782;
+  --rim: #926536;
+  --wood: url(timber.svg), linear-gradient(#493023, #281b16);
+  --frame:
+    inset 0 1px #ffcc7a55, inset 0 -2px #11090799, 0 0 0 2px #130c09,
+    0 4px 7px #0005;
+}
+body {
+  color: var(--paper);
+  background:
+    radial-gradient(ellipse at top, #492d1f66, transparent 65%),
+    url(timber.svg), #191311;
+  background-blend-mode: normal, soft-light, normal;
+  min-height: 100dvh;
+  --red: #ffbe51;
+}
+.logo,
+h1,
+h2,
+.info h3,
+.price,
+dialog h3,
+.score,
+.hero button,
+.guild-head .title {
+  font-family: Hall, Georgia, serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.logo {
+  color: var(--gold);
+  font-size: 29px;
+  text-shadow: 0 2px #000;
+}
+.logo svg {
+  border: 1px solid #e6ba5e;
+  border-radius: 50%;
+  color: #ffdf96;
+  padding: 5px;
+  width: 36px;
+  height: 36px;
+  box-shadow:
+    0 0 0 2px #502609,
+    inset 0 0 6px #260c03;
+  background: radial-gradient(#ba3c28, #691419);
+}
+.avatar,
+.guild-head .avatar {
+  display: inline-block;
+  flex: none;
+  background-image: url(guests.webp);
+  background-size: 400% 200%;
+  border: 1.5px solid #dcac5c;
+  box-shadow:
+    0 0 0 2px #160e0b,
+    inset 0 0 4px #1a0d08;
+}
+header [data-a="profile"] {
+  margin-left: 5px;
+}
+nav button {
+  color: #d5bc98;
+}
+nav .on {
+  color: #ffcf65;
+  text-shadow: 0 0 14px #fb982466;
+}
+nav .on svg {
+  filter: drop-shadow(0 0 5px #f8812c80);
+}
+.hero,
+.guild {
+  border: 2px solid #a8793b;
+  border-radius: 12px;
+  background:
+    linear-gradient(90deg, #10080663, transparent 67%),
+    url(tavern.webp) center 54% / cover;
+  box-shadow:
+    inset 0 0 0 2px #301708,
+    inset 0 0 32px #0c0705,
+    0 0 0 2px #100904,
+    0 7px 18px #0006;
+}
+.hero {
+  height: clamp(280px, 28vw, 332px);
+  padding-left: 6%;
+}
+.hero:before,
+.hero:after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  pointer-events: none;
+  border: 1px solid #ffca6773;
+  border-radius: 7px;
+}
+.hero:after {
+  inset: 1px;
+  border: 0;
+  background: radial-gradient(circle at 89% 49%, #ff8b182b, transparent 16%);
+  animation: ember 1.9s ease-out both;
+}
+@keyframes ember {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.hero h1 {
+  font-size: clamp(48px, 5.2vw, 70px);
+  line-height: 0.98;
+  color: #ffe4a1;
+  text-shadow:
+    0 3px 0 #5d280e,
+    0 3px 15px #000;
+  letter-spacing: -0.035em;
+  margin: 15px 0 22px;
+}
+.hero small {
+  color: #ffdc93;
+  text-shadow: 0 1px 5px #000;
+  font-size: 12px;
+}
+.primary,
+.hero button,
+.soft,
+a,
+.bar button,
+.bar select,
+.people button,
+dialog .close {
+  border-radius: 7px;
+  border: 1px solid var(--rim);
+  background: var(--wood);
+  background-blend-mode: soft-light;
+  color: var(--paper);
+  box-shadow: var(--frame);
+}
+.primary,
+.hero button,
+.people .on,
+.bar .on {
+  background: url(timber.svg), linear-gradient(#b23c25, #7d1b15 55%, #62130f);
+  background-blend-mode: soft-light;
+  color: #ffe3a2;
+  border-color: #d69a4b;
+  text-shadow: 0 1px 2px #3c0e09;
+  box-shadow:
+    inset 0 0 0 2px #60130c,
+    inset 0 3px #e68a50,
+    0 0 0 2px #200c03,
+    0 4px 8px #0007;
+}
+.hero button {
+  min-height: 45px;
+  padding: 2px 21px 0;
+  font-size: 17px;
+}
+.people {
+  gap: 12px;
+  padding: 24px 3px 12px;
+}
+.people button {
+  padding: 5px 15px 5px 8px;
+  min-height: 46px;
+  border-radius: 26px;
+}
+.people .on {
+  border-color: #efbc62;
+}
+.bar h2,
+h2,
+dialog h3 {
+  color: var(--gold);
+}
+h2 {
+  font-size: 30px;
+}
+h2 span,
+.by,
+.profile small,
+dialog p,
+.person p,
+footer,
+.desc small,
+.category,
+.player small,
+.profile small,
+#estimate,
+#hint,
+details {
+  color: var(--dim);
+}
+.bar {
+  margin: 16px 0;
+}
+.bar select option {
+  background: #2a1b14;
+  color: var(--paper);
+}
+.card,
+.empty,
+.person,
+dialog,
+.players,
+.achievements,
+aside.show {
+  color: var(--paper);
+  background: url(timber.svg), linear-gradient(130deg, #39271d, #241914 75%);
+  background-blend-mode: soft-light;
+  border: 1px solid #906437;
+  box-shadow: var(--frame);
+  border-radius: 10px;
+}
+.card {
+  padding: 5px 5px 13px;
+}
+.card .pic,
+.relic {
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow:
+    inset 0 0 0 1px #ebbb6b73,
+    inset 0 0 14px #100605b5,
+    0 0 0 1px #0e0907;
+}
+.relic {
+  background-image: url(items.webp);
+  background-size: 400% 200%;
+}
+dialog .relic {
+  width: min(215px, 80%);
+  margin: 14px auto 20px;
+}
+.info {
+  padding: 12px 8px 0;
+}
+.info h3 {
+  color: #ffe8bc;
+  font-size: 18px;
+}
+.price {
+  color: #ffcf5d;
+  font-size: 21px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 4px 0 10px;
+}
+.price:before {
+  content: "";
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 1px solid #efbd55;
+  box-shadow:
+    inset 0 0 0 2px #a65e09,
+    0 1px 3px #070402;
+  background: linear-gradient(120deg, #fffaaa, #db8312);
+}
+.by {
+  border-top: 1px solid #9b72484f;
+  padding-top: 10px;
+  font-size: 13px;
+  color: #e5c89c;
+}
+.by small {
+  color: #c3a27d;
+}
+.heart,
+dialog .close {
+  color: #ffe6b2;
+  background: #21150ff0;
+  border: 1px solid #c29458;
+  box-shadow:
+    0 1px 5px #0009,
+    inset 0 1px 3px #ffe39c2e;
+  border-radius: 50%;
+}
+.heart.taken svg {
+  color: #ff7462;
+  fill: #e13a30;
+}
+.heart svg {
+  width: 21px;
+  height: 21px;
+}
+dialog {
+  border: 2px solid #ae7945;
+}
+dialog::backdrop {
+  background: #090402b8;
+}
+input,
+textarea,
+dialog select {
+  border: 1px solid #825733;
+  background: #160f0c;
+  color: #ffe9c7;
+  box-shadow: inset 0 2px 6px #0008;
+  border-radius: 6px;
+}
+dialog select {
+  padding: 11px;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #ab9078;
+}
+.error {
+  color: #ff9984;
+}
+.portraits {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 12px 0 22px;
+}
+.portraits .avatar {
+  width: min(15vw, 68px);
+  height: auto;
+  aspect-ratio: 1;
+}
+.portraits [aria-pressed="true"] .avatar {
+  box-shadow:
+    0 0 0 3px #ffcf55,
+    0 0 15px #ff930099;
+}
+.guild {
+  background-image:
+    linear-gradient(90deg, #140b08ee, #160d09ad 90%), url(tavern.webp);
+  background-size: cover;
+}
+.player + .player,
+.prize + .prize {
+  border-color: #80593677;
+}
+.guild-head small,
+.title:not([class*="tier"]) {
+  color: var(--dim);
+}
+.tier0,
+.tier1,
+.tier2,
+.tier3 {
+  --ink: var(--gem);
+}
+progress,
+progress::-webkit-progress-bar {
+  background: #100a08;
+}
+.rarities span {
+  background: #120c08;
+}
+.reward .emblem {
+  background: radial-gradient(
+    ellipse closest-side,
+    color-mix(in srgb, var(--gem) 22%, transparent),
+    transparent
+  );
+}
+@media (hover: hover) {
+  .primary:hover,
+  .soft:hover,
+  .hero button:hover,
+  .card:hover,
+  .people button:hover {
+    filter: brightness(1.14);
+  }
+  .primary:hover {
+    background: linear-gradient(#b23c25, #761d15);
+  }
+  .soft:hover {
+    background: #523726;
+  }
+  .card:hover .pic img {
+    transform: scale(1.025);
+  }
+}
+@media (max-width: 740px) {
+  header,
+  main {
+    width: 93%;
+  }
+  .logo {
+    font-size: 24px;
+  }
+  .logo svg {
+    width: 31px;
+    height: 31px;
+  }
+  nav {
+    background: url(timber.svg), linear-gradient(#3b281c, #1c110c);
+    background-blend-mode: soft-light;
+    border-top: 2px solid #aa7d46;
+    box-shadow: 0 -4px 14px #0803019c;
+    padding-top: 9px;
+  }
+  .hero {
+    height: 210px;
+    background-image:
+      linear-gradient(90deg, #110a08ed 0%, #170b09b5 34%, transparent 77%),
+      url(tavern.webp);
+    background-position: 82% center;
+    padding-left: 5.5%;
+  }
+  .hero h1 {
+    font-size: clamp(29px, 8.7vw, 42px);
+    margin: 12px 0 18px;
+  }
+  .hero small {
+    font-size: 9px;
+    letter-spacing: 1.3px;
+  }
+  .hero button {
+    font-size: 14px;
+    padding: 0 13px;
+    min-height: 38px;
+  }
+  .hero button svg {
+    width: 16px;
+  }
+  .people {
+    padding: 16px 3px 8px;
+    gap: 9px;
+  }
+  .people button {
+    padding: 4px 12px 4px 6px;
+    min-height: 40px;
+  }
+  h2 {
+    font-size: 23px;
+  }
+  .bar {
+    margin: 10px 0 14px;
+  }
+  .bar select {
+    color: transparent;
+    background: #382619 url(sort.svg) center no-repeat;
+  }
+  .grid {
+    gap: 11px;
+  }
+  .card {
+    padding: 4px 4px 10px;
+    border-radius: 8px;
+  }
+  .info {
+    padding: 9px 5px 0;
+  }
+  .info h3 {
+    font-size: 15px;
+  }
+  .price {
+    font-size: 17px;
+    margin: 3px 0 6px;
+  }
+  .price:before {
+    width: 11px;
+    height: 11px;
+  }
+  .by {
+    font-size: 12px;
+    padding-top: 7px;
+  }
+  .by .avatar {
+    width: 22px;
+    height: 22px;
+  }
+  .heart {
+    background: #1a0e0bd9;
+    width: 40px;
+    height: 40px;
+  }
+  .heart svg {
+    width: 18px;
+    height: 18px;
+  }
+  dialog {
+    border-radius: 16px 16px 0 0;
+  }
+  .guild-head h2 {
+    font-size: 18px;
+  }
+  .guild .score {
+    font-size: 20px;
+  }
+}
+@media (max-width: 360px) {
+  .bar h2 {
+    font-size: 19px;
+  }
+  .bar h2 span {
+    font-size: 15px;
+  }
+  .info h3 {
+    font-size: 14px;
+  }
+  .hero {
+    height: 190px;
+  }
+}
+@media (max-width: 740px) {
+  .bar select {
+    background-blend-mode: normal;
+  }
+}

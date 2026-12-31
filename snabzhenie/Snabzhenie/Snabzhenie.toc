@@ -1,0 +1,20 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: Снабженец
+## Notes: Ящики, задания мастера, цены аукциона и маршрут сдачи. /snab
+## IconTexture: Interface\Icons\INV_Crate_07
+## Version: 1.5.3
+## SavedVariables: SnabMarketDB
+## SavedVariablesPerCharacter: SnabCharacterDB
+## OptionalDeps: Auctionator
+
+Catalog.lua
+Places.lua
+Model.lua
+Stock.lua
+Route.lua
+Market.lua
+ClassicUI.lua
+Window.lua
+RouteUI.lua
+Events.lua

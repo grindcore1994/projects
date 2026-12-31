@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#5ec7f8">
+<title>Где у деда середина?</title>
+<meta name="description" content="Один дед, две булочки. Попробуй найти середину!">
+<meta property="og:title" content="Где у деда середина?">
+<meta property="og:description" content="Подвинь булочки и узнай.">
+<meta property="og:image" content="https://dedulina-seredina.vercel.app/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="rubik-bubbles-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="scene.css">
+<script defer src="toy.js"></script>
+</head>
+<body>
+<main id="stage">
+  <div class="sky" aria-hidden="true">
+    <i class="cloud left"></i><i class="cloud right"></i>
+    <i class="cloud bottom-left"></i><i class="cloud bottom-right"></i>
+  </div>
+  <div id="reward" aria-hidden="true">
+    <svg class="rays" viewBox="-50 -50 100 100" fill="none" stroke="#fff9cd" stroke-width="4" stroke-linecap="round">
+      <path d="M-21 -12l-13 -8 M-12 -21l-8 -13 M0 -23v-16 M12 -21l8 -13 M21 -12l13 -8 M24 0h14 M-24 0h-14 M-21 12l-9 5 M21 12l9 5"/>
+    </svg>
+    <div class="dot"></div>
+    <h1>Дедулина<br>середина</h1>
+  </div>
+  <div id="backup" aria-hidden="true"><div class="face"><i></i><i></i><b></b></div><div class="bun"></div><div class="bun"></div></div>
+  <canvas id="toy" aria-hidden="true"></canvas>
+  <svg id="question" viewBox="0 0 1000 185" aria-hidden="true">
+    <defs>
+      <path id="lettering" d="M10 154 Q500 -12 990 154"/>
+      <text id="words" text-anchor="middle" dy="0"><textPath href="#lettering" startOffset="50%">Где у деда середина?</textPath></text>
+    </defs>
+    <use href="#words" class="edge" y="6"/>
+    <use href="#words" class="paint"/>
+  </svg>
+  <div class="hint" aria-hidden="true">
+    <svg width="40" height="24" viewBox="0 0 40 24"><path d="M3 13q14 1 32-2m-8-7 9 7-7 8"/></svg>
+    <span id="hint">Веди курсор к центру</span>
+    <svg width="40" height="24" viewBox="0 0 40 24"><path d="M3 13q14 1 32-2m-8-7 9 7-7 8"/></svg>
+  </div>
+  <button id="play" aria-label="Где у деда середина? Раздвинуть булочки" aria-expanded="false" aria-controls="reward"></button>
+  <span id="announcement" role="status"></span>
+</main>
+</body>
+</html>
